@@ -487,7 +487,7 @@ class SelectField(SelectFieldBase):
         if self.process_errors:
             return
 
-        if not self.validate_choice:
+        if not self.validate_choice or self.data is None:
             return
 
         if self.choices is None:
